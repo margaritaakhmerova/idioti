@@ -9,9 +9,9 @@
 using namespace std;
 
 int main() {
-    SetConsoleCP(65001);
-    SetConsoleOutputCP(65001);
-    setlocale(LC_ALL, "C.UTF-8");
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+    setlocale(LC_ALL, ".UTF-8");
 
     int choice;
     double rub, amount, rate;
