@@ -3,7 +3,7 @@
 #include <clocale>
 
 #include "gladkov.h"
-#include "andrushenko.h"
+#include "Andrushenko.h"
 #include "akhmerova.h"
 
 using namespace std;
